@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/github-banner.jpg" alt="Gabriela Olivera — Data Analytics" width="100%">
+  <img src="./assets/github-banner.jpg" alt="Gabriela Olivera, Data Analytics" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ---
 
-Hi, I'm Gabriela Olivera, an independent data analyst based in New Zealand, helping small businesses ask their numbers a question — and actually get a clear answer.
+Hi, I'm Gabriela Olivera, an independent data analyst based in New Zealand, helping small businesses ask their numbers a question, and actually get a clear answer.
 
 ### About
 
@@ -27,16 +27,19 @@ Working hours are NZST/NZDT (UTC+12/+13).
 - **Small business analytics.** Fixed-price Excel and Power BI reporting systems that replace manual copy-pasting with automated Power Query pipelines and clean data models.
 - **Geospatial & primary-sector modelling.** Combining public New Zealand datasets (LINZ, S-map, LCDB, weather feeds) to evaluate land suitability and supply-chain risk in horticulture.
 - **Reproducible data storytelling.** Structuring open, documented case studies where the methodology and scoring logic are transparent from raw CSV to final visual.
+- **Automation and AI agents.** Building reusable n8n workflows and AI agents that take repetitive admin and reporting work off a small team, such as capturing invoices into a clean register or screening and sorting incoming information. I test each one on my own business first, then adapt it for clients.
 
 ---
 
 ### Selected work
 
-- **[optimising-kiwifruit-export](https://github.com/gabrielaoliveranz/optimising-kiwifruit-export)** — *APOPHENIA*: Operational risk intelligence simulator for NZ kiwifruit export, combining weather, port congestion, fruit quality, and regulatory load into a unified risk model. Built in Python.
-- **[horticultural-land-suitability-nz](https://github.com/gabrielaoliveranz/horticultural-land-suitability-nz)** — Geospatial land-suitability analysis for Bay of Plenty kiwifruit horticulture using real NZ government datasets (LINZ, S-map, LCDB, Open-Meteo), spatial joins, and a documented scoring model.
-- **[terroir-case-study](https://github.com/gabrielaoliveranz/terroir-case-study)** — Narrated case study for *Terroir*, the static HTML companion to the live Streamlit geospatial dashboard.
-- **[grain-case](https://github.com/gabrielaoliveranz/grain-case)** — Method and architecture behind the *Litchfields Grain* case study: unified Excel data model, Power Query ETL, and operational dashboard (built with zero client data).
-- **[gabrielaoliveranz.github.io](https://github.com/gabrielaoliveranz/gabrielaoliveranz.github.io)** — Source code for my consultancy website ([gabrielaolivera.nz](https://gabrielaolivera.nz)), built with semantic HTML, custom CSS tokens, and self-hosted assets.
+- **[optimising-kiwifruit-export](https://github.com/gabrielaoliveranz/optimising-kiwifruit-export)**: *APOPHENIA*: Operational risk intelligence simulator for NZ kiwifruit export, combining weather, port congestion, fruit quality, and regulatory load into a unified risk model. Built in Python.
+- **[horticultural-land-suitability-nz](https://github.com/gabrielaoliveranz/horticultural-land-suitability-nz)**: Geospatial land-suitability analysis for Bay of Plenty kiwifruit horticulture using real NZ government datasets (LINZ, S-map, LCDB, Open-Meteo), spatial joins, and a documented scoring model.
+- **[terroir-case-study](https://github.com/gabrielaoliveranz/terroir-case-study)**: Narrated case study for *Terroir*, the static HTML companion to the live Streamlit geospatial dashboard.
+- **[grain-case](https://github.com/gabrielaoliveranz/grain-case)**: Method and architecture behind the *Litchfields Grain* case study: unified Excel data model, Power Query ETL, and operational dashboard (built with zero client data).
+- **[imdb-movie-investment-dashboard](https://github.com/gabrielaoliveranz/imdb-movie-investment-dashboard)**: Power BI and SQL dashboard analysing 74,159 IMDb movies to guide a production investment decision, with every key number validated against the source database.
+- **[claude-web-skills](https://github.com/gabrielaoliveranz/claude-web-skills)**: Claude skills for building and launching small web products, based on bugs that actually happened while shipping three real products.
+- **[gabrielaoliveranz.github.io](https://github.com/gabrielaoliveranz/gabrielaoliveranz.github.io)**: Source code for my consultancy website ([gabrielaolivera.nz](https://gabrielaolivera.nz)), built with semantic HTML, custom CSS tokens, and self-hosted assets.
 
 ---
 
@@ -48,8 +51,9 @@ Working hours are NZST/NZDT (UTC+12/+13).
 | **Data & Modelling** | Python (pandas, GeoPandas, Streamlit), SQL |
 | **Geospatial & Open Data** | LINZ, S-map, LCDB, Open-Meteo APIs |
 | **Web & Publishing** | HTML/CSS, GitHub Pages, Markdown |
+| **Automation** | n8n, AI agents |
 
-Nothing here is a religious position — just the stack that survives real-world messy spreadsheets and hands over cleanly to clients.
+Nothing here is a religious position, just the stack that survives real-world messy spreadsheets and hands over cleanly to clients.
 
 ---
 
@@ -63,7 +67,7 @@ Nothing here is a religious position — just the stack that survives real-world
 
 ### Data privacy & handling
 
-- **Zero client data in public repos.** Everything on this profile uses public New Zealand datasets or synthetic records. Client spreadsheets and Xero exports stay strictly within the client's own environment.
+- **Zero client data in public repos.** Everything on this profile uses public datasets or synthetic records. Client spreadsheets and Xero exports stay strictly within the client's own environment.
 - **Local-first & minimal exposure.** Models are built to run inside the tools the business already owns (Excel, Power BI) without routing sensitive financial or operational records through unnecessary external servers.
 - **Full details:** [gabrielaolivera.nz/privacy](https://gabrielaolivera.nz/privacy)
 
@@ -71,8 +75,8 @@ Nothing here is a religious position — just the stack that survives real-world
 
 ### Contact
 
-- **Website** — [gabrielaolivera.nz](https://gabrielaolivera.nz)
-- **Email** — [hello@gabrielaolivera.nz](mailto:hello@gabrielaolivera.nz)
+- **Website**: [gabrielaolivera.nz](https://gabrielaolivera.nz)
+- **Email**: [hello@gabrielaolivera.nz](mailto:hello@gabrielaolivera.nz)
 - **Happy to talk about:** small business reporting bottlenecks, Power Query / Power BI architecture, NZ primary-sector data projects, or collaborating on open analytical case studies.
 
 *Code in these repositories is MIT licensed unless stated otherwise. Case studies use public or synthetic datasets to protect client confidentiality.*
