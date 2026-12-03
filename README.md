@@ -27,12 +27,13 @@ Working hours are NZST/NZDT (UTC+12/+13).
 - **Small business analytics.** Fixed-price Excel and Power BI reporting systems that replace manual copy-pasting with automated Power Query pipelines and clean data models.
 - **Geospatial & primary-sector modelling.** Combining public New Zealand datasets (LINZ, S-map, LCDB, weather feeds) to evaluate land suitability and supply-chain risk in horticulture.
 - **Reproducible data storytelling.** Structuring open, documented case studies where the methodology and scoring logic are transparent from raw CSV to final visual.
-- **Automation and AI agents.** Building reusable n8n workflows and AI agents that take repetitive admin and reporting work off a small team, such as capturing invoices into a clean register or screening and sorting incoming information. I test each one on my own business first, then adapt it for clients.
+- **Automation and AI agents.** Building reusable n8n workflows and AI agents that take repetitive admin and reporting work off a small team, such as reading invoices from a folder or Gmail into a clean Excel register, checking them against the bank statement, and producing a formatted report ready for the accountant. I test each one on my own business first, then adapt it for clients.
 
 ---
 
 ### Selected work
 
+- **[invoice-register-n8n](https://github.com/gabrielaoliveranz/invoice-register-n8n)**: *Invoice register automation*: n8n workflows that read invoices (PDF or Gmail) with AI, build an Excel register with GST, duplicate checks and foreign-currency conversion, reconcile against the bank statement, and produce an accountant-ready report. Includes sample data and screenshots.
 - **[optimising-kiwifruit-export](https://github.com/gabrielaoliveranz/optimising-kiwifruit-export)**: *APOPHENIA*: Operational risk intelligence simulator for NZ kiwifruit export, combining weather, port congestion, fruit quality, and regulatory load into a unified risk model. Built in Python.
 - **[horticultural-land-suitability-nz](https://github.com/gabrielaoliveranz/horticultural-land-suitability-nz)**: Geospatial land-suitability analysis for Bay of Plenty kiwifruit horticulture using real NZ government datasets (LINZ, S-map, LCDB, Open-Meteo), spatial joins, and a documented scoring model.
 - **[terroir-case-study](https://github.com/gabrielaoliveranz/terroir-case-study)**: Narrated case study for *Terroir*, the static HTML companion to the live Streamlit geospatial dashboard.
@@ -51,7 +52,7 @@ Working hours are NZST/NZDT (UTC+12/+13).
 | **Data & Modelling** | Python (pandas, GeoPandas, Streamlit), SQL |
 | **Geospatial & Open Data** | LINZ, S-map, LCDB, Open-Meteo APIs |
 | **Web & Publishing** | HTML/CSS, GitHub Pages, Markdown |
-| **Automation** | n8n, AI agents |
+| **Automation** | n8n, AI document reading, Gmail, ExcelJS |
 
 Nothing here is a religious position, just the stack that survives real-world messy spreadsheets and hands over cleanly to clients.
 
@@ -77,6 +78,6 @@ Nothing here is a religious position, just the stack that survives real-world me
 
 - **Website**: [gabrielaolivera.nz](https://gabrielaolivera.nz)
 - **Email**: [hello@gabrielaolivera.nz](mailto:hello@gabrielaolivera.nz)
-- **Happy to talk about:** small business reporting bottlenecks, Power Query / Power BI architecture, NZ primary-sector data projects, or collaborating on open analytical case studies.
+- **Happy to talk about:** small business reporting bottlenecks, automating invoice and expense admin, Power Query / Power BI architecture, NZ primary-sector data projects, or collaborating on open analytical case studies.
 
 *Code in these repositories is MIT licensed unless stated otherwise. Case studies use public or synthetic datasets to protect client confidentiality.*
