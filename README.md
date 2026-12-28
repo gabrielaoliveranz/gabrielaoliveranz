@@ -34,7 +34,7 @@ Working hours are NZST/NZDT (UTC+12/+13).
 
 ### Selected work
 
-- **[meet-dot](https://github.com/gabrielaoliveranz/meet-dot)**: *Meet Dot*, the AI assistant on my website: the decisions behind him, how he was built and tested, screenshots and a 40-second video. He answers from approved information only, keeps personal details out of the AI and helps visitors book a call.
+- <img src="./assets/dot-wave.png" width="22" height="22" align="top" alt="Dot waving"> **[meet-dot](https://github.com/gabrielaoliveranz/meet-dot)**: *Meet Dot*, the AI assistant on my website: the decisions behind him, how he was built and tested, screenshots and a 40-second video. He answers from approved information only, keeps personal details out of the AI and helps visitors book a call.
 - **[invoice-register-n8n](https://github.com/gabrielaoliveranz/invoice-register-n8n)**: *Invoice register automation*: n8n workflows that read invoices (PDF or Gmail) with AI, build an Excel register with GST, duplicate checks and foreign-currency conversion, reconcile against the bank statement, and produce an accountant-ready report. Includes sample data and screenshots.
 - **[grain-case](https://github.com/gabrielaoliveranz/grain-case)**: Method behind the *Litchfields Grain* case study: a unified Excel data model, Power Query and an operational dashboard. No client data.
 - **[horticultural-land-suitability-nz](https://github.com/gabrielaoliveranz/horticultural-land-suitability-nz)**: Geospatial land-suitability analysis for Bay of Plenty kiwifruit horticulture using real NZ government datasets (LINZ, S-map, LCDB, Open-Meteo), spatial joins, and a documented scoring model.
