@@ -25,22 +25,22 @@ Working hours are NZST/NZDT (UTC+12/+13).
 ### Currently working on
 
 - **Small business analytics.** Fixed-price Excel and Power BI reporting systems that replace manual copy-pasting with automated Power Query pipelines and clean data models.
+- **Automation and AI agents.** Building reusable n8n workflows and AI agents that take repetitive admin and reporting work off a small team, such as reading invoices from a folder or Gmail into a clean Excel register, checking them against the bank statement, and producing a formatted report ready for the accountant. I test each one on my own business first, then adapt it for clients.
+- **AI website assistants.** Friendly, branded chat assistants for small business websites that answer questions from approved information only, share starting prices, collect enquiries with consent and help visitors book a call. The first one, Dot, runs on my own website.
 - **Geospatial & primary-sector modelling.** Combining public New Zealand datasets (LINZ, S-map, LCDB, weather feeds) to evaluate land suitability and supply-chain risk in horticulture.
 - **Reproducible data storytelling.** Structuring open, documented case studies where the methodology and scoring logic are transparent from raw CSV to final visual.
-- **Automation and AI agents.** Building reusable n8n workflows and AI agents that take repetitive admin and reporting work off a small team, such as reading invoices from a folder or Gmail into a clean Excel register, checking them against the bank statement, and producing a formatted report ready for the accountant. I test each one on my own business first, then adapt it for clients.
 
 ---
 
 ### Selected work
 
+- **[meet-dot](https://github.com/gabrielaoliveranz/meet-dot)**: *Meet Dot*, the AI assistant on my website: the decisions behind him, how he was built and tested, screenshots and a 40-second video. He answers from approved information only, keeps personal details out of the AI and helps visitors book a call.
 - **[invoice-register-n8n](https://github.com/gabrielaoliveranz/invoice-register-n8n)**: *Invoice register automation*: n8n workflows that read invoices (PDF or Gmail) with AI, build an Excel register with GST, duplicate checks and foreign-currency conversion, reconcile against the bank statement, and produce an accountant-ready report. Includes sample data and screenshots.
-- **[optimising-kiwifruit-export](https://github.com/gabrielaoliveranz/optimising-kiwifruit-export)**: *APOPHENIA*: Operational risk intelligence simulator for NZ kiwifruit export, combining weather, port congestion, fruit quality, and regulatory load into a unified risk model. Built in Python.
+- **[grain-case](https://github.com/gabrielaoliveranz/grain-case)**: Method behind the *Litchfields Grain* case study: a unified Excel data model, Power Query and an operational dashboard. No client data.
 - **[horticultural-land-suitability-nz](https://github.com/gabrielaoliveranz/horticultural-land-suitability-nz)**: Geospatial land-suitability analysis for Bay of Plenty kiwifruit horticulture using real NZ government datasets (LINZ, S-map, LCDB, Open-Meteo), spatial joins, and a documented scoring model.
-- **[terroir-case-study](https://github.com/gabrielaoliveranz/terroir-case-study)**: Narrated case study for *Terroir*, the static HTML companion to the live Streamlit geospatial dashboard.
-- **[grain-case](https://github.com/gabrielaoliveranz/grain-case)**: Method and architecture behind the *Litchfields Grain* case study: unified Excel data model, Power Query ETL, and operational dashboard (built with zero client data).
-- **[imdb-movie-investment-dashboard](https://github.com/gabrielaoliveranz/imdb-movie-investment-dashboard)**: Power BI and SQL dashboard analysing 74,159 IMDb movies to guide a production investment decision, with every key number validated against the source database.
-- **[claude-web-skills](https://github.com/gabrielaoliveranz/claude-web-skills)**: Claude skills for building and launching small web products, based on bugs that actually happened while shipping three real products.
-- **[gabrielaoliveranz.github.io](https://github.com/gabrielaoliveranz/gabrielaoliveranz.github.io)**: Source code for my consultancy website ([gabrielaolivera.nz](https://gabrielaolivera.nz)), built with semantic HTML, custom CSS tokens, and self-hosted assets.
+- **[imdb-movie-investment-dashboard](https://github.com/gabrielaoliveranz/imdb-movie-investment-dashboard)**: Power BI and SQL analysis of 74,159 IMDb movies (2005 to 2024) to guide a production investment decision, with every key number validated against the source database.
+- **[claude-web-skills](https://github.com/gabrielaoliveranz/claude-web-skills)**: Three Claude skills for small digital products: a web launch checklist with scripts that check phones, accessibility and SEO, a design playbook, and n8n invoice automation lessons. Every rule comes from a real bug.
+- **[gabrielaolivera.nz](https://gabrielaolivera.nz)**: My consultancy website ([source](https://github.com/gabrielaoliveranz/gabrielaoliveranz.github.io)): semantic HTML, custom CSS tokens, self-hosted assets, accessibility checks on every change, and Dot in the corner.
 
 ---
 
@@ -51,8 +51,8 @@ Working hours are NZST/NZDT (UTC+12/+13).
 | **BI & Spreadsheets** | Excel (Power Query, Power Pivot, DAX), Power BI |
 | **Data & Modelling** | Python (pandas, GeoPandas, Streamlit), SQL |
 | **Geospatial & Open Data** | LINZ, S-map, LCDB, Open-Meteo APIs |
-| **Web & Publishing** | HTML/CSS, GitHub Pages, Markdown |
-| **Automation** | n8n, AI document reading, Gmail, ExcelJS |
+| **Web & Publishing** | HTML/CSS, JavaScript, GitHub Pages, Cloudflare Workers, Markdown |
+| **Automation & AI** | n8n, AI document reading, Gmail, ExcelJS, website AI assistants |
 
 Nothing here is a religious position, just the stack that survives real-world messy spreadsheets and hands over cleanly to clients.
 
@@ -70,6 +70,7 @@ Nothing here is a religious position, just the stack that survives real-world me
 
 - **Zero client data in public repos.** Everything on this profile uses public datasets or synthetic records. Client spreadsheets and Xero exports stay strictly within the client's own environment.
 - **Local-first & minimal exposure.** Models are built to run inside the tools the business already owns (Excel, Power BI) without routing sensitive financial or operational records through unnecessary external servers.
+- **AI helps with the method, never with client data.** I use AI tools for technical work like formulas and code. Client figures, files and details never go into them.
 - **Full details:** [gabrielaolivera.nz/privacy](https://gabrielaolivera.nz/privacy)
 
 ---
@@ -78,6 +79,6 @@ Nothing here is a religious position, just the stack that survives real-world me
 
 - **Website**: [gabrielaolivera.nz](https://gabrielaolivera.nz)
 - **Email**: [hello@gabrielaolivera.nz](mailto:hello@gabrielaolivera.nz)
-- **Happy to talk about:** small business reporting bottlenecks, automating invoice and expense admin, Power Query / Power BI architecture, NZ primary-sector data projects, or collaborating on open analytical case studies.
+- **Happy to talk about:** small business reporting bottlenecks, automating invoice and expense admin, an AI assistant for your website, Power Query / Power BI architecture, NZ primary-sector data projects, or collaborating on open analytical case studies.
 
 *Code in these repositories is MIT licensed unless stated otherwise. Case studies use public or synthetic datasets to protect client confidentiality.*
