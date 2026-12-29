@@ -1,5 +1,5 @@
-﻿<p align="center">
-  <img src="./assets/github-banner.jpg" alt="Gabriela Olivera, Data Analytics" width="100%">
+<p align="center">
+  <img src="./assets/github-banner.gif" alt="Gabriela Olivera, Data Analytics" width="100%">
 </p>
 
 <p align="center">
